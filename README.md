@@ -1,5 +1,7 @@
 # Parcel depot reports
 
+> **This is practice code.** It belongs to lab 1 of [Agentic engineering](https://gettarmac.com/agentic-engineering), Tarmac's free course on building software with AI coding tools. The business, the people and the data are made up. You turn a vague request into a clear brief, have an AI coding tool make the change, and check the result.
+
 The reports the depot counter runs each morning. Parcels arrive from couriers,
 wait on the shelf, and are collected by the people they are addressed to. The
 courier is paid a handling fee for each parcel collected.
