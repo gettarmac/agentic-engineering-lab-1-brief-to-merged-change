@@ -1,0 +1,10 @@
+[
+  {"id": "P-1001", "recipient": "A. Nguyen", "arrived_at": "2026-02-26T23:10:00Z", "collected_at": "2026-02-27T05:42:00Z", "courier": "Brisbane Couriers", "fee_cents": 750},
+  {"id": "P-1002", "recipient": "J. Okafor", "arrived_at": "2026-02-27T01:05:00Z", "collected_at": "2026-03-01T14:20:00Z", "courier": "Northside Freight", "fee_cents": 1200},
+  {"id": "P-1003", "recipient": "M. Rossi", "arrived_at": "2026-02-28T22:30:00Z", "collected_at": null, "courier": "Brisbane Couriers", "fee_cents": 750},
+  {"id": "P-1004", "recipient": "S. Patel", "arrived_at": "2026-03-02T00:15:00Z", "collected_at": "2026-03-04T03:00:00Z", "courier": "Brisbane Couriers", "fee_cents": 950},
+  {"id": "P-1005", "recipient": "L. Chen", "arrived_at": "2026-03-03T04:40:00Z", "collected_at": "2026-03-08T13:55:00Z", "courier": "Northside Freight", "fee_cents": 1200},
+  {"id": "P-1006", "recipient": "R. Walker", "arrived_at": "2026-03-04T06:00:00Z", "collected_at": "2026-03-08T14:05:00Z", "courier": "Brisbane Couriers", "fee_cents": 750},
+  {"id": "P-1007", "recipient": "K. Smith", "arrived_at": "2026-03-05T02:20:00Z", "collected_at": null, "courier": "Northside Freight", "fee_cents": 1200},
+  {"id": "P-1008", "recipient": "D. Murphy", "arrived_at": "2026-03-06T23:50:00Z", "collected_at": "2026-03-10T00:30:00Z", "courier": "Brisbane Couriers", "fee_cents": 950}
+]
